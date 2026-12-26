@@ -1,0 +1,5 @@
+source/
+data/cz_cnb/test.jsonl
+data/sk_nbs/test.jsonl
+__pycache__/
+.DS_Store
